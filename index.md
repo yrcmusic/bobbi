@@ -3,7 +3,7 @@ title: Bobbi AI Privacy Policy
 ---
 
 
-_Last updated: 22 November 2026_
+_Last updated: 10 December 2026_
 
 Bobbi AI ("Bobbi", "the bot", "we") is a Discord bot run by the staff of the **Blox Studio** Discord server. It answers questions about Blox Studio's Roblox games and chats with members.
 
@@ -12,8 +12,7 @@ By using Bobbi in any way, you agree to this policy. "Using Bobbi" includes:
 - posting in any channel Bobbi is set up to read or reply in,
 - @mentioning Bobbi, or replying to one of Bobbi's messages,
 - sending Bobbi images or GIFs,
-- using any of Bobbi's slash commands,
-- boosting the server while Bobbi is in it.
+- using any of Bobbi's slash commands.
 
 If you don't agree, don't use Bobbi in any of these ways. You can keep using the rest of the server as normal.
 
@@ -23,6 +22,7 @@ You must follow Discord's Terms of Service to use Bobbi, including Discord's min
 Bobbi only reads:
 - messages in channels staff have set up for Bobbi, including any channel where Bobbi reads recent messages for context,
 - messages anywhere in the server that @mention Bobbi or reply to Bobbi,
+- messages in public channels, checked automatically for keywords staff have set up (like a game name), so Bobbi can auto-reply to common questions. Messages without a keyword are ignored right away and not stored,
 - images, GIFs and link previews in those messages, when staff have turned image reading on,
 - the message you replied to, when you mention or reply to Bobbi,
 - your Discord user ID, username, display name and whether you boost the server.
@@ -32,6 +32,8 @@ Bobbi ignores every other message. It does not read direct messages.
 ## 3. How your data is used
 Your data is used only to run Bobbi:
 - **To reply:** your message, a few recent messages for context, and any image are sent to a third-party AI provider, which writes Bobbi's reply. We currently use Anthropic (Claude). We may switch to a different AI provider at any time without notice. We only use providers and plans that do **not** train their AI models on the data we send.
+- **To auto-reply to keywords:** when a message has a keyword but it's unclear whether it's a question, that one message is sent to the AI provider to check. If staff set a keyword to get a full answer, it's handled like a normal reply.
+- **To avoid repeating auto-replies:** for keywords staff set to reply only once per person, Bobbi keeps the Discord user IDs of people it already replied to (no messages).
 - **To apply limits and perks:** daily image limits, extra images staff give you, booster perks, cooldowns and spam checks.
 - **To keep the server safe:** Bobbi follows the server's moderation rules and may refuse to answer.
 
