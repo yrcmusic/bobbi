@@ -3,7 +3,7 @@ title: Bobbi AI Privacy Policy
 ---
 
 
-_Last updated: 10 December 2026_
+_Last updated: 17 December 2026_
 
 Bobbi AI ("Bobbi", "the bot", "we") is a Discord bot run by the staff of the **Blox Studio** Discord server. It answers questions about Blox Studio's Roblox games and chats with members.
 
@@ -34,6 +34,7 @@ Your data is used only to run Bobbi:
 - **To reply:** your message, a few recent messages for context, and any image are sent to a third-party AI provider, which writes Bobbi's reply. We currently use Anthropic (Claude). We may switch to a different AI provider at any time without notice. We only use providers and plans that do **not** train their AI models on the data we send.
 - **To auto-reply to keywords:** when a message has a keyword but it's unclear whether it's a question, that one message is sent to the AI provider to check. If staff set a keyword to get a full answer, it's handled like a normal reply.
 - **To avoid repeating auto-replies:** for keywords staff set to reply only once per person, Bobbi keeps the Discord user IDs of people it already replied to (no messages).
+- **To run polls:** when you vote in a Bobbi poll, Bobbi keeps your Discord user ID and the answer you picked, so you can't vote twice and can change your vote. It checks your roles when you vote but doesn't store them. Blox Studio staff can see who voted for what.
 - **To apply limits and perks:** daily image limits, extra images staff give you, booster perks, cooldowns and spam checks.
 - **To keep the server safe:** Bobbi follows the server's moderation rules and may refuse to answer.
 
@@ -52,6 +53,7 @@ Data may be processed in countries other than yours, including the United States
 
 ## 5. What we store and for how long
 - **Image allowance:** your user ID and how many images you used today (reset every day), plus any extra images staff gave you (kept until used).
+- **Poll votes:** your user ID and the answer you picked, for each poll you vote in. Deleted 30 days after the poll ends; only the vote totals are kept, and those are deleted after 90 days.
 - **Staff notes:** facts moderators type in with a slash command. They are not taken from member messages.
 - **Usage totals:** token counts and estimated cost per month, with no message content or user info.
 - **Short-term memory:** recent message text is held in memory for a few minutes (for example to stop the same question being spammed) and is cleared when the bot restarts.
